@@ -12,28 +12,28 @@ const slides = [
     img: hero1,
     title: "Advanced Skin Brightening & Glow Treatments",
     subtitle: "Personalized care for strong, healthy, confident hair.",
-    brand: "GroHair & GloSkin Thanjavur",
+    brand: "GroHair & GloSkin Ramanathapuram",
   },
   {
     id: 3,
     img: hero3,
     title: "Experience GroHair Excellence",
     subtitle: "Premium technology & visible results.",
-    brand: "GroHair & GloSkin Thanjavur",
+    brand: "GroHair & GloSkin Ramanathapuram",
   },
   {
     id: 2,
     img: hero2,
     title: "Anti-Aging & Skin Rejuvenation",
     subtitle: "Achieve clean, smooth, radiant skin with medical-grade care.",
-    brand: "GroHair & GloSkin Thanjavur",
+    brand: "GroHair & GloSkin Ramanathapuram",
   },
    {
     id: 4,
     img: hero5,
     title: "Eyebrow Transplant Perfection",
     subtitle: "Achieve fuller, natural-looking brows with precise follicle restoration.",
-    brand: "GroHair & GloSkin Thanjavur",
+    brand: "GroHair & GloSkin Ramanathapuram",
   },
 ];
 

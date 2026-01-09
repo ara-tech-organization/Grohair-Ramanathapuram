@@ -48,7 +48,7 @@ export default function BeforeAfterSection() {
     <section className={styles.section}>
       <h2 className={styles.title}>Before & After Transformations</h2>
       <p className={styles.subtitle}>
-        Real client results from GroHair & GloSkin Thanjavur.
+        Real client results from GroHair & GloSkin Ramanathapuram.
       </p>
 
       <div className={styles.sliderWrapper}>

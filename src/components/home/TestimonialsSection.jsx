@@ -15,7 +15,7 @@ const DATA = [
     id: 1,
     type: "Hair Treatment",
     text:
-      "It's been a very fantastic and nice experience with advanced gro hair and glo skin Thanjavur team, I got the best result after my GFC treatment. The way they handle the customer is really nice, polite, and sweet. Thank you",
+      "It's been a very fantastic and nice experience with advanced gro hair and glo skin Ramanathapuram team, I got the best result after my GFC treatment. The way they handle the customer is really nice, polite, and sweet. Thank you",
     name: "RAMANATHAN – Hair Treatment",
     img: avatar1,
   },
@@ -39,7 +39,7 @@ const DATA = [
     id: 4,
     type: "Skin & Hair Treatment",
     text:
-      "GroHair & GloSkin Thanjavur provide excellent care and support through out my treatment.",
+      "GroHair & GloSkin Ramanathapuram provide excellent care and support through out my treatment.",
     name: "RAGHU – Skin & Hair Treatment",
     img: avatar4,
   },

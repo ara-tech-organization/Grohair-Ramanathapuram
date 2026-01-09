@@ -90,7 +90,7 @@ export default function ContactPage() {
           <div className={styles.mapWrapper}>
             <iframe
               title="clinic-location"
-              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3546.939232706588!2d79.136112!3d10.773315!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baab962ed07ae27%3A0x301c1c67f63e3b6c!2sAdvanced%20GroHair%20%26%20GloSkin%20-%20Thanjavur!5e1!3m2!1sen!2sin!4v1764052023250!5m2!1sen!2sin"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3936.704156210575!2d78.840318074502!3d9.359426083730314!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3b01970964eef73b%3A0x9d93cc4f33902180!2sAdvanced%20GroHair%20%26%20Gloskin%20-%20Ramanathapuram!5e0!3m2!1sen!2sin!4v1767942464842!5m2!1sen!2sin"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
               className={styles.mapIframe}
@@ -103,7 +103,7 @@ export default function ContactPage() {
       <FontAwesomeIcon icon={faPhoneAlt} />
     </span>
     <p className={styles.infoTitle}>Phone</p>
-    <p className={styles.infoValue}>+918098756789</p>
+    <p className={styles.infoValue}>+919176556789</p>
   </div>
 
   <div className={styles.infoBox}>
@@ -111,7 +111,7 @@ export default function ContactPage() {
       <FontAwesomeIcon icon={faEnvelope} />
     </span>
     <p className={styles.infoTitle}>Email</p>
-    <p className={styles.infoValue}>grohairgloskintnj@gmail.com</p>
+    <p className={styles.infoValue}>grohairgloskinramanathapuram@gmail.com</p>
   </div>
 
   <div className={styles.infoBox}>
@@ -119,7 +119,7 @@ export default function ContactPage() {
       <FontAwesomeIcon icon={faMapMarkerAlt} />
     </span>
     <p className={styles.infoTitle}>Address</p>
-    <p className={styles.infoValue}>3,1st Floor,Philomena Hotel and Apartment,Arulananda Nagar,Thanjavur,Tamil Nadu-613007</p>
+    <p className={styles.infoValue}>1st Floor, 3/2, Mandapam Road, 2nd St, opposite to Elahi Shopping Mall, Vasantha Nagar, Ramanathapuram, Tamil Nadu 623504</p>
   </div>
 </div>
 

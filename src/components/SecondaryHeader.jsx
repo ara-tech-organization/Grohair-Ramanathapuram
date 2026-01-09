@@ -14,13 +14,13 @@ const SecondaryHeader = () => {
         <div className={styles.left}>
           <div className={styles.item}>
             <FontAwesomeIcon icon={faPhone} />
-            <a href="tel:+918098756789"> (+91) 80987 56789</a>
+            <a href="tel:+919176556789"> (+91) 91765 56789</a>
           </div>
 
           <div className={styles.item}>
             <FontAwesomeIcon icon={faEnvelope} />
-            <a href="mailto:grohairgloskintnj@gmail.com">
-               grohairgloskintnj@gmail.com
+            <a href="mailto:grohairgloskinramanathapuram@gmail.com">
+               grohairgloskinramanathapuram@gmail.com
             </a>
           </div>
         </div>
@@ -28,7 +28,7 @@ const SecondaryHeader = () => {
         {/* RIGHT SIDE: SOCIAL ICONS */}
         <div className={styles.right}>
           <a
-            href="https://www.facebook.com/adgrohairgloskinthanjavur"
+            href="https://www.facebook.com/adgrohairgloskinramanathapuram"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -36,7 +36,7 @@ const SecondaryHeader = () => {
           </a>
 
           <a
-            href="https://www.instagram.com/adgrohairgloskinthanjavur/"
+            href="https://www.instagram.com/adgrohairgloskinramanathapuram/"
             target="_blank"
             rel="noopener noreferrer"
           >
@@ -44,7 +44,7 @@ const SecondaryHeader = () => {
           </a>
 
           <a
-            href="https://www.youtube.com/@AdGrohairGloskinThanjavur"
+            href="https://www.youtube.com/@AdGrohairGloskinramanathapuram"
             target="_blank"
             rel="noopener noreferrer"
           >
